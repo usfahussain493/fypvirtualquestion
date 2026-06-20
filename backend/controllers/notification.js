@@ -1,4 +1,4 @@
-import notification from "../models/Notification.js";
+import notification from "../models/notification.js";
 
 
 // Add a new notification (Global for all users)
