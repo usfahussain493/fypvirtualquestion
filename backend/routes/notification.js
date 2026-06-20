@@ -3,7 +3,7 @@ import {
   addNotification,
   getUnreadNotifications,
   markNotificationsAsRead,
-} from "../controllers/notification.js";
+} from "../controllers/Notification.js";
 
 const router = express.Router();
 
